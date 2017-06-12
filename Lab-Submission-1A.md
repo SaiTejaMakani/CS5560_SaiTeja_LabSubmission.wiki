@@ -9,7 +9,7 @@ below is the screen shot of the program and results.
 
 using already existing GitHub account. done all the Zen hub operation specified and attached the screenshots below.
 
-Created 3 increments as milestones and marked as completed after closing all the three tasks.
+Created 3 increments as milestones and marked as completed after closing all the issues.
 below is the screen shot of milestones.![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission1A/Documentation/Lab1A_milestones.jpg)
 
 
