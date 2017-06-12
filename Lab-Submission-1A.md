@@ -28,5 +28,9 @@ Increment 2 analytical graph:
 Increment 3 analytical graph:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission1A/Documentation/lab1a_increment3.jpg)
 
+Turnitin Submission for LAb1A Source Code.
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission1A/Documentation/Turnitin%201A.jpg)
+
+
 
 
