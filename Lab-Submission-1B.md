@@ -36,4 +36,5 @@ result2: Who are persons?![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_Lab
 
 result3 :how many organizations?![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission1B/Documentation/Lab1B_Q3_how_many_org.jpg)
 
+At the same time when there is some irrelevant question asked, the program will throw an error message as shown below.![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission1B/Documentation/error.jpg)
 
