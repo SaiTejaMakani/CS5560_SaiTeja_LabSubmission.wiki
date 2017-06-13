@@ -1,4 +1,4 @@
-## Lab Submission 1B Q2 and Q3 
+# Lab Submission 1B Q2 and Q3 
 # Q2. a.)POS
   #   b.)NER
   #   c.)Co-Reference
