@@ -18,7 +18,21 @@ Answer 2B:
 Flow chat of answer 2B is below:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab%202b%20flow%20chat.JPG)
 
+result for the question answering system is shown below. it will answer all the questions on LOCATIONS, ORGANIZATION and PERSONS. like who are, what are, how many, who is etc all.
+
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output1.jpg)
+
+written few of the spark transformations and spark actions are shown are below. code is written below and outputs are shown below.
+ 
+val input= sc.textFile("E:\\KDM\\bbc\\sport\\011.txt")//scala transform function
+    //write rdd transformations here
+    println("contains - in each sentence:");
+    input.foreach( x => println(x.contains("-")));
+    println("first line in input file are::"+input.first());//scala actions
+    val inter_input = input.filter(_.contains("-"));//filters "-" charecters
+    println("input text file contains:" +inter_input.count() + " lines")//scala action methodes
+    //write rdd transformations above
+    inter_input.saveAsTextFile("scala_Output")//scala transform function
 
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output2.JPG)
 
