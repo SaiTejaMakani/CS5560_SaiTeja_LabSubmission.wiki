@@ -18,7 +18,7 @@ Answer 2B:
 Flow chat of answer 2B is below:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab%202b%20flow%20chat.JPG)
 
-![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output1.JPG)
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output1.jpg)
 
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output2.JPG)
 
