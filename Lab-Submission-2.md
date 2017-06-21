@@ -16,3 +16,4 @@ output has shown by the case sensitive and all the words started with special ch
 Answer 2B:
 ==========================================================================================================================
 Flow chat of answer 2B is below:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab%202b%20flow%20chat.JPG)
