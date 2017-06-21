@@ -1,6 +1,6 @@
 Lab Submission 2
 ==========================================================================================================================
-Question 2A:
+Answer 2A:
 ==========================================================================================================================
 written scala program to read text file and and split into words
 writtena java program to lemmanatize the words suing NLP
@@ -13,5 +13,6 @@ outputs are shown below:
 output has shown by the case sensitive and all the words started with special charecters also listed in output.
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2a_output2.jpg)
 ==========================================================================================================================
-Question 2B:
+Answer 2B:
 ==========================================================================================================================
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/Kdm%20lab%202b%20flow%20chat.pdf)
