@@ -1,4 +1,6 @@
 ## Lab Submission 3:
+# 1.
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission3/Documentation/question_1_ans.pdf)
 
 # 2.
 ### Comparing results with out lemmatization, with lemmatization and using ngram approach for the tfidf words.
