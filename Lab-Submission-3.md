@@ -171,3 +171,44 @@ Exception in thread "main" java.lang.IllegalStateException: [Ljava.lang.String;@
 17/06/27 17:15:04 INFO SparkContext: Invoking stop() from shutdown hook
 
 Process finished with exit code 1
+
+# 3. Reduced duplicate values in stored data sets using ngram approach
+## ////////////////output question 3//////////////////
+
+"C:\Program Files\Java\jdk1.8.0_121\bin\java" "-javaagent:E:\KDM\IntelliJ IDEA Community Edition 2017.1.4\lib\idea_rt.jar=64277:E:\KDM\IntelliJ IDEA Community Edition 2017.1.4\bin" -Dfile.encoding=UTF-8 -classpath 
+
+===ngram_var========have at will those ============have at
+at will
+will those
+17/06/27 22:40:41 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 59.6 KB, free 8.7 MB)
+
+have-->  W2V values are below printed:
+
+specific 0.8159474217414325
+intellectual 0.8159267391098277
+at-->  W2V values are below printed:
+
+open 0.24382908143706455
+bc 0.2437300081134124
+will-->  W2V values are below printed:
+
+daily 0.3915694632172791
+not 0.3915488441238842
+those-->  W2V values are below printed:
+
+can 0.6417074764049666
+learning 0.640707446946013
+
+17/06/27 22:41:12 INFO StanfordCoreNLP: Adding annotator dcoref
+Please ask relevent Question. Ex: (how many persons?)(what are organizations?)
+what are organizations?
+17/06/27 22:47:15 INFO StanfordCoreNLP: Adding annotator tokenize
+
+what-1:->WP
+are-2:->VBP
+organizations-3:->NNS
+?-4:->.
+There are 0 Organizations listed 
+
+
+Process finished with exit code 0
