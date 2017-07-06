@@ -14,6 +14,11 @@
 
 # 2 D Q & A System:
 
+invoked the java program from scala 
+stored the output of letter with starting words into the file.
+outputs are shown below:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2a_output1.jpg)
+
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output2.JPG)
 
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission2/Documentation/lab2b_output3.JPG)
