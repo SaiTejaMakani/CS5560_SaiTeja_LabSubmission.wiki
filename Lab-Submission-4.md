@@ -7,7 +7,6 @@
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission4/Documentation/Concept%20NET.jpg)
 
 # 2 C WORD NET:
-
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission4/Documentation/WordNet.jpg)
 
 # 2 C LDA:
