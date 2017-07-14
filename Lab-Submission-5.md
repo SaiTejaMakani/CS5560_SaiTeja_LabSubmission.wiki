@@ -6,10 +6,15 @@ Observations:
 the classification results are pretty similar to all the classification processes. but there is a slight increase in the results when we use only TF function instead of TFIDF, but using only TF does give much meaning to the context of the document.
 
 one more observation is we are getting same results when we use a decision tree, irrespective of the TF, TFIDF and NLP techniques used on the data set.
-### 2. 
-below is the statistics of the various classification algorithm upon k-means and LDA results on my dataset.they ran on all three kinds of classification methods like Random Forest, Naïve Bayes and Decision Tree. on various techiniques like only TF, ONLY TFIDF and with out NLP processing.
+### 2.
+### Training corpus using Kmeans
+below is the screens hot showing how my data set is being trained using kmeans
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission5/Documentation/1_B_ANS_kmeans.jpg)
+### classification
+below is the statistics of the various classification algorithm upon k-means and LDA results on my dataset.they ran on all three kinds of classification methods like Random Forest, Naïve Bayes and Decision Tree. on various techniques like only TF, ONLY TFIDF and with out NLP processing.
 when comparing them most of the values for TFIDF and less than only TF. but the truth is with TFIDF only we will get valid results.
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission5/Documentation/1_B_ANS.jpg)
+### yahoo dataset using.
 When ever a question is asked, the system will search for the relevant question from Yahoo questions and answers section. matches the section it belongs to and searches for the relevant answer from the section.
 below is the output of finding the specific section of a question.
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission5/Documentation/1_B_ANS_yahoo.JPG)  
