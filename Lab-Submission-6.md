@@ -7,7 +7,8 @@ I am using BBC sports data to create my own ontology
 ### creation of dataProperties:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission6/Documentation/dataprop.JPG)
 
-### creation of Individuals:![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission6/Documentation/individuals.JPG)
+### creation of Individuals:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission6/Documentation/individuals.JPG)
 
 ### creation of object Properties:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission6/Documentation/object_pro.JPG)
