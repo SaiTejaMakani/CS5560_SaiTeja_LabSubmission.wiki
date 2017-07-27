@@ -19,7 +19,12 @@ Lab Submission 7
 ### b. Ontology using Yahoo Data:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/YahooOnt.png)
 
-### 2. II Triplets and properties automatic creation
+### 2. II Triplets and individuals extracted automatically
+Triplets extracted:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/triplets%20extrated.JPG)
+Individuals:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/individuals.JPG)
+
 
 ### 2. III Question and Answers
 ## question 1![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/result1.png)
