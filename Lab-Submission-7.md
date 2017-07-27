@@ -19,7 +19,8 @@ Lab Submission 7
 ### b. Ontology using Yahoo Data:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/YahooOnt.png)
 
-### 2. II Triplets 
+### 2. II Triplets and properties automatic creation
+
 ### 2. III Question and Answers
 ## question 1![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/result1.png)
 
@@ -42,4 +43,5 @@ Lab Submission 7
 ## question 10![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/result10.png)
 
 ### 2. IV Maxhine Learning Data
+
  
