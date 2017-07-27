@@ -21,6 +21,7 @@ Lab Submission 7
 
 ### 2. II Triplets 
 ### 2. III Question and Answers
-## question 1
+## Question 1
+## Question 1
 ### 2. IV Maxhine Learning Data
  
