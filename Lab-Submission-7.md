@@ -13,3 +13,8 @@ Lab Submission 7
 ### Query4:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/ICE4.png)
 
+## 2 I. Designing Ontology:
+     ### a. Ontology using WikiRef data:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/OBAMaOnt.png)
+     ### b. Ontology using Yahoo Data:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/YahooOnt.png) 
