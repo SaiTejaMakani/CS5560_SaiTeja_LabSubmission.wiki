@@ -22,7 +22,9 @@ Lab Submission 7
 ### 2. II Triplets and individuals extracted automatically
 Triplets extracted:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/triplets%20extrated.JPG)
+
 Individuals:
+
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/individuals.JPG)
 
 
