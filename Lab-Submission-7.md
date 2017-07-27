@@ -1,4 +1,15 @@
 Lab Submission 7
 
-## In Class Exercise:
+## 1 In Class Exercise:
 ![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/BusinessOnt.png)
+
+### Query1:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/ICE1.png)
+
+### Query2:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/ICE2.png)
+### Query3:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/ICE3.png)
+### Query4:
+![](https://github.com/SaiTejaMakani/CS5560_SaiTeja_LabSubmission/blob/master/LabSubmission7/Documentation/ICE4.png)
+
